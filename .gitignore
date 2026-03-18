@@ -1,0 +1,24 @@
+### Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+### Virtual environments
+venv/
+.venv/
+
+### Environment secrets
+.env
+.env.*
+
+### Logs / runtime
+logs/
+.bot.lock
+*.log
+
+### OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
